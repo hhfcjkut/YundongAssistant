@@ -48,4 +48,5 @@
 
 ## Releases
 
-加密安装包在 Releases：最新 `v1.0.0-locked`。
+加密安装包在 Releases：最新 `v0.13.11-locked`。
+- 每次数据随机（V0.13.11 起）
